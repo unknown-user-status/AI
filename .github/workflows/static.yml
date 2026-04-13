@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eigent AI – Private AI Co‑Worker</title>
+  <meta name="description" content="Join Eigent AI – the open‑source, self‑hosted AI cowork desktop. Use invite code VHZQA7YE3URTA4 to get started.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --primary:#0066ff;
+      --bg:#f9fafb;
+      --text:#111;
+      --light:#fff;
+    }
+    body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);}
+    header{background:url('https://picsum.photos/seed/eigent/1200/800') center/cover; text-align:center;padding:6rem 1rem;color:#fff;}
+    header h1{font-size:2.5rem;margin:0 0 .5rem;}
+    header p{font-size:1.2rem;margin:0 0 1.5rem;}
+    .btn{display:inline-block;background:var(--primary);color:#fff;padding:.8rem 1.5rem;border-radius:.4rem;font-weight:600;text-decoration:none;transition:.2s;}
+    .btn:hover{background:#004fcc;}
+    .container{max-width:1100px;margin:auto;padding:2rem 1rem;}
+    .grid{display:grid;gap:2rem;}
+    @media(min-width:600px){.grid-3{grid-template-columns:repeat(3,1fr);}}
+    .benefit{background:#fff;padding:1.5rem;border-radius:.4rem;box-shadow:0 2px 6px rgba(0,0,0,.05);text-align:center;}
+    .benefit h3{margin-top:0;font-size:1.2rem;color:var(--primary);}
+    .steps{display:flex;flex-direction:column;gap:1.5rem;margin:2rem 0;}
+    @media(min-width:600px){.steps{flex-direction:row;justify-content:space-between;}}
+    .step{flex:1;background:#fff;padding:1.2rem;border-radius:.4rem;box-shadow:0 2px 6px rgba(0,0,0,.05);text-align:center;}
+    .step span{display:block;font-size:2rem;margin-bottom:.5rem;color:var(--primary);}
+    footer{background:#eee;padding:1rem;text-align:center;font-size:.9rem;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Join Eigent AI – Your Private AI Co‑Worker</h1>
+  <p>Self‑hosted, extensible, and completely under your control.</p>
+  <a class="btn" href="https://www.eigent.ai/signup?invite_code=VHZQA7YE3URTA4" target="_blank">Sign Up Now</a>
+</header>
+
+<main class="container">
+
+  <section class="grid grid-3">
+    <div class="benefit">
+      <h3>Private & Self‑Hosted</h3>
+      <p>Your data never leaves your machine unless you choose to share it.</p>
+    </div>
+    <div class="benefit">
+      <h3>Extensible Plugins</h3>
+      <p>Add coding, security, OSINT, and any custom tool you need.</p>
+    </div>
+    <div class="benefit">
+      <h3>No Cloud Lock‑In</h3>
+      <p>Connect any LLM API key or run a local model – you decide.</p>
+    </div>
+  </section>
+
+  <section class="steps">
+    <div class="step"><span>1️⃣</span><strong>Install</strong><br>Download the desktop app for Windows/macOS/Linux.</div>
+    <div class="step"><span>2️⃣</span><strong>Connect</strong><br>Add your LLM API keys or launch a local model.</div>
+    <div class="step"><span>3️⃣</span><strong>Boost</strong><br>Enable plugins, run agents, automate your workflow.</div>
+  </section>
+
+  <section class="benefit" style="margin-top:2rem;">
+    <h3>What Users Say</h3>
+    <p>“Eigent is the most flexible AI assistant I’ve used – it fits right into my security workflow.” – Jane D.</p>
+    <p>“Finally a private AI coworker that I can extend with my own scripts.” – Alex K.</p>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Eigent AI – <a href="https://www.eigent.ai" target="_blank">eigent.ai</a>
+</footer>
+
+</body>
+</html>
